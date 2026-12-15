@@ -1,0 +1,40 @@
+.language-toggle {
+  height: 36px;
+  min-width: 76px;
+  padding: 0 12px;
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: 3px;
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.site-shell[dir="rtl"] {
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+.site-shell[dir="rtl"] .hero-bg {
+  background-image: linear-gradient(270deg,rgba(7,16,31,.88) 0%,rgba(7,16,31,.48) 56%,rgba(7,16,31,.12) 100%),url('https://images.unsplash.com/photo-1596422846543-75c6fc197f3d?auto=format&fit=crop&w=2200&q=90');
+}
+
+.site-shell[dir="rtl"] .text-link svg,
+.site-shell[dir="rtl"] .btn svg {
+  transform: scaleX(-1);
+}
+
+.site-shell[dir="rtl"] .nav-links button {
+  text-align: right;
+}
+
+.site-shell[dir="rtl"] h1,
+.site-shell[dir="rtl"] h2,
+.site-shell[dir="rtl"] h3 {
+  letter-spacing: 0;
+}
+
+@media(max-width:900px) {
+  .language-toggle {
+    margin-inline-start: auto;
+  }
+}
